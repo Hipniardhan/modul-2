@@ -1,0 +1,49 @@
+#parent {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: 100vh;
+  gap: 5px;
+}
+
+.card {
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(121, 67, 34);
+  height: 94vh;
+}
+
+.gambar {
+  background-color: rgb(86, 192, 121);
+  width: 80%;
+  height: 40%;
+}
+
+.nama {
+  color: antiquewhite;
+}
+
+.harga {
+  color: rgb(241, 241, 95);
+}
+
+.diskon {
+  color: rgb(99, 237, 212);
+}
+
+@media screen and (max-width: 768px) {
+  #parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: 100vh;
+    gap: 5px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #parent {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    height: 100vh;
+    gap: 5px;
+  }
+}

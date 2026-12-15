@@ -1,0 +1,19 @@
+body {
+  background-color: black;
+  justify-items: center;
+}
+
+.midle {
+  width: 140vh;
+  height: 54vh;
+  background: #9d5e16;
+  justify-items: center;
+  padding-top: 10%;
+  padding-bottom: 10%;
+}
+
+.target {
+  width: 47vh;
+  height: 47vh;
+  background: #f9f9f9;
+}
