@@ -1,0 +1,17 @@
+import { useState } from "react"
+
+export default function StatePage (){
+    const [ counter, setCounter ] = useState<number>(0);
+
+    const addCounter = () => {
+        setCounter((prev) => prev +1);
+    }
+    return (
+        <>
+            <div className="flex justify-center items-center gap-3">
+                <h1 className="text-2xl">{counter}</h1>
+                <button className="btn bg-green-300 text-white" onClick={addCounter}>Add</button>
+            </div>
+        </>
+    )
+}
